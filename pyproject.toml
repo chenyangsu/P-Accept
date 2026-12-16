@@ -24,6 +24,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "pytest>=8.0.0",
+    "requests>=2.31.0",
 ]
 experiments = [
     "pandas>=2.1.1",
